@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="嘉峪关律师 - 本地5年+执业经验，专注民事、刑事、商事、房产、餐饮行业法律服务。嘉峪关本地律师，高效响应，专业可靠。">
+    <meta name="keywords" content="嘉峪关律师,嘉峪关法律咨询,嘉峪关合同纠纷律师,嘉峪关刑事辩护律师,嘉峪关房产律师,嘉峪关餐饮行业律师">
+    <!-- Open Graph 标签 -->
+    <meta property="og:title" content="嘉峪关律师 - 张律师【本地5年+经验】- 专注民事/刑事/商事法律服务">
+    <meta property="og:description" content="嘉峪关本地律师，5年+执业经验，全领域法律服务。专注合同纠纷、刑事辩护、房产交易、餐饮行业法律事务。">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.example.com">
+    <meta property="og:image" content="https://www.example.com/images/jiayuguan-hero.jpg">
+    <!-- 结构化数据 -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "LegalService",
+        "name": "嘉峪关正义律师事务所",
+        "description": "嘉峪关本地律师，提供民事、刑事、商事、房产、餐饮行业法律服务",
+        "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "嘉峪关市",
+            "addressRegion": "甘肃省",
+            "streetAddress": "XX路XX大厦X层"
+        },
+        "telephone": "138-8888-8888",
+        "openingHours": "Mo-Fr 09:00-18:00",
+        "url": "https://www.example.com"
+    }
+    </script>
+    <title>嘉峪关律师 - 张律师【本地5年+经验】- 专注民事/刑事/商事法律服务</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+</head>
+<body>
+    <!-- 在线咨询悬浮按钮 -->
+    <div class="floating-consult">
+        <a href="tel:13888888888" class="floating-btn phone-btn">
+            <i class="fas fa-phone"></i>
+        </a>
+        <a href="#contact" class="floating-btn consult-btn">
+            <i class="fas fa-comments"></i>
+            <span>免费咨询</span>
+        </a>
+        <a href="https://wa.me/8613888888888" class="floating-btn whatsapp-btn">
+            <i class="fab fa-weixin"></i>
+        </a>
+    </div>
+
+    <!-- 顶部导航栏 -->
+    <header class="header">
+        <div class="container">
+            <nav class="navbar">
+                <a href="#" class="logo">
+                    <i class="fas fa-balance-scale"></i>
+                    <span>嘉峪关<span class="logo-highlight">律师</span></span>
+                </a>
+                <ul class="nav-menu">
+                    <li><a href="#home">首页</a></li>
+                    <li><a href="#about">关于我</a></li>
+                    <li><a href="#services">业务领域</a></li>
+                    <li><a href="#cases">成功案例</a></li>
+                    <li><a href="#knowledge">法律科普</a></li>
+                    <li><a href="#contact">联系方式</a></li>
+                </ul>
+                <div class="nav-contact">
+                    <a href="tel:13888888888" class="contact-phone">
+                        <i class="fas fa-phone-alt"></i>
+                        <span>24小时咨询: 138-8888-8888</span>
+                    </a>
+                </div>
+                <button class="menu-toggle" aria-label="菜单">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- 首屏 Banner -->
+    <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">嘉峪关本地律师 • 5年+执业经验 • 全领域法律服务</h1>
+                <p class="hero-subtitle">专注合同纠纷、刑事辩护、房产交易、餐饮行业法律事务，家门口的靠谱律师</p>
+                <div class="hero-buttons">
+                    <a href="#contact" class="btn btn-primary">免费咨询</a>
+                    <a href="#contact" class="btn btn-secondary">预约面谈</a>
+                </div>
+                <div class="hero-info">
+                    <p><i class="fas fa-clock"></i> 24小时响应电话: 138-8888-8888</p>
+                    <p><i class="fas fa-map-marker-alt"></i> 律所地址: 嘉峪关市XX路XX大厦X层 (近长城第一墩)</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 关于我 -->
+    <section id="about" class="section about-section">
+        <div class="container">
+            <h2 class="section-title">关于我</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>张律师 <span class="badge">执业律师</span></h3>
+                    <p class="about-intro"><strong>扎根嘉峪关5年+，熟悉本地法院、仲裁机构办案流程，累计处理本地案件200+件，擅长解决本地人高频法律问题。</strong></p>
+                    <p>执业证号: 123456789012345678</p>
+                    <p>所属律所: 嘉峪关正义律师事务所</p>
+                    <p>学历背景: 中国政法大学法学硕士</p>
+                    <p>专业认证: 高级企业法律顾问、刑事辩护专业律师</p>
+                    <div class="about-quote">
+                        <h4><i class="fas fa-quote-left"></i> 执业理念</h4>
+                        <p>以客户为中心，专业、高效、诚信，用法律为嘉峪关个人/企业保驾护航。</p>
+                    </div>
+                </div>
+                <div class="about-images">
+                    <div class="certificate-grid">
+                        <div class="cert-item">
+                            <div class="cert-placeholder">
+                                <i class="fas fa-file-certificate"></i>
+                                <p>律师执业证</p>
+                            </div>
+                        </div>
+                        <div class="cert-item">
+                            <div class="cert-placeholder">
+                                <i class="fas fa-graduation-cap"></i>
+                                <p>法学硕士学位证</p>
+                            </div>
+                        </div>
+                        <div class="cert-item">
+                            <div class="cert-placeholder">
+                                <i class="fas fa-award"></i>
+                                <p>优秀律师奖</p>
+                            </div>
+                        </div>
+                        <div class="cert-item">
+                            <div class="cert-placeholder">
+                                <i class="fas fa-ribbon"></i>
+                                <p>客户锦旗</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 业务领域 -->
+    <section id="services" class="section services-section">
+        <div class="container">
+            <h2 class="section-title">业务领域</h2>
+            <p class="section-subtitle">专注嘉峪关本地高频法律需求，提供专业化解决方案</p>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-home"></i>
+                    </div>
+                    <h3>民事纠纷</h3>
+                    <p class="service-tag">本地案例 80+</p>
+                    <ul>
+                        <li>离婚财产分割、抚养权</li>
+                        <li>民间借贷、交通事故</li>
+                        <li>邻里纠纷、侵权赔偿</li>
+                    </ul>
+                    <div class="service-footer">
+                        <a href="#contact" class="service-link">咨询详情</a>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-gavel"></i>
+                    </div>
+                    <h3>刑事辩护</h3>
+                    <p class="service-tag">熟悉嘉峪关检察院/法院办案流程</p>
+                    <ul>
+                        <li>取保候审、会见当事人</li>
+                        <li>量刑辩护、刑事附带民事</li>
+                        <li>职务犯罪、经济犯罪</li>
+                    </ul>
+                    <div class="service-footer">
+                        <a href="#contact" class="service-link">咨询详情</a>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-briefcase"></i>
+                    </div>
+                    <h3>商事纠纷</h3>
+                    <p class="service-tag">餐饮行业专项服务</p>
+                    <ul>
+                        <li>合同起草/审核</li>
+                        <li>股东追责、企业法律顾问</li>
+                        <li>餐饮行业合伙/转让/债务处理</li>
+                    </ul>
+                    <div class="service-footer">
+                        <a href="#contact" class="service-link">咨询详情</a>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-building"></i>
+                    </div>
+                    <h3>房产交易</h3>
+                    <p class="service-tag">嘉峪关房产交易法律专家</p>
+                    <ul>
+                        <li>二手房买卖</li>
+                        <li>房产份额转让</li>
+                        <li>税费争议、物业纠纷</li>
+                    </ul>
+                    <div class="service-footer">
+                        <a href="#contact" class="service-link">咨询详情</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 成功案例 -->
+    <section id="cases" class="section cases-section">
+        <div class="container">
+            <h2 class="section-title">成功案例</h2>
+            <p class="section-subtitle">嘉峪关本地真实案例，用事实说话</p>
+            <div class="cases-grid">
+                <div class="case-card">
+                    <h3>嘉峪关XX小区房产份额转让纠纷</h3>
+                    <p class="case-location"><i class="fas fa-map-marker-alt"></i> 嘉峪关市人民法院审理</p>
+                    <p class="case-desc">当事人因房产份额转让与兄弟产生纠纷，涉及产权认定、转让协议效力等问题。通过收集历史证据、厘清产权关系，成功为当事人争取到合法产权，避免家庭矛盾激化。</p>
+                    <div class="case-result">
+                        <span class="result-badge">成功争取产权</span>
+                    </div>
+                </div>
+                <div class="case-card">
+                    <h3>餐饮行业合伙纠纷</h3>
+                    <p class="case-location"><i class="fas fa-map-marker-alt"></i> 嘉峪关市仲裁委员会</p>
+                    <p class="case-desc">嘉峪关某餐厅合伙人退股争议，涉及投资款返还、债务分担。通过调解+证据梳理，为当事人挽回损失15万元，避免冗长诉讼，维持商业关系。</p>
+                    <div class="case-result">
+                        <span class="result-badge">挽回15万元损失</span>
+                    </div>
+                </div>
+                <div class="case-card">
+                    <h3>交通事故人身损害赔偿</h3>
+                    <p class="case-location"><i class="fas fa-map-marker-alt"></i> 嘉峪关市城区人民法院</p>
+                    <p class="case-desc">当事人被货车撞伤，对方保险公司拒赔。通过医疗鉴定、误工证明等证据收集，成功为当事人争取到医疗费、误工费、精神抚慰金共计28万元赔偿。</p>
+                    <div class="case-result">
+                        <span class="result-badge">获赔28万元</span>
+                    </div>
+                </div>
+                <div class="case-card">
+                    <h3>民间借贷纠纷</h3>
+                    <p class="case-location"><i class="fas fa-map-marker-alt"></i> 嘉峪关市人民法院</p>
+                    <p class="case-desc">出借人借款50万元，借款人逾期不还且失联。通过财产线索调查、诉讼保全，成功查封借款人房产，最终实现债权全额回收。</p>
+                    <div class="case-result">
+                        <span class="result-badge">全额回收50万元</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 法律科普 -->
+    <section id="knowledge" class="section knowledge-section">
+        <div class="container">
+            <h2 class="section-title">法律科普</h2>
+            <p class="section-subtitle">嘉峪关本地实用法律知识，每周更新</p>
+            <div class="knowledge-content">
+                <div class="articles-grid">
+                    <article class="article-card">
+                        <h3><a href="#">嘉峪关二手房交易税费怎么算？</a></h3>
+                        <p class="article-meta">发布于 2026-03-25 | 阅读量 1,245</p>
+                        <p>详细解析嘉峪关二手房交易中的契税、个人所得税、增值税等税费计算方式，以及合法避税策略。</p>
+                    </article>
+                    <article class="article-card">
+                        <h3><a href="#">嘉峪关企业注册必知法律风险</a></h3>
+                        <p class="article-meta">发布于 2026-03-18 | 阅读量 892</p>
+                        <p>分析嘉峪关企业注册过程中常见的法律风险，包括股东协议、注册资本、经营范围等关键问题。</p>
+                    </article>
+                    <article class="article-card">
+                        <h3><a href="#">借条这么写才有效！</a></h3>
+                        <p class="article-meta">发布于 2026-03-11 | 阅读量 2,103</p>
+                        <p>民间借贷中借条的正确写法，包括利息约定、还款期限、担保人等重要条款，避免借贷纠纷。</p>
+                    </article>
+                    <article class="article-card">
+                        <h3><a href="#">餐饮行业劳动合同注意事项</a></h3>
+                        <p class="article-meta">发布于 2026-03-04 | 阅读量 756</p>
+                        <p>针对嘉峪关餐饮行业的特殊性，讲解劳动合同签订、社保缴纳、工伤处理等法律问题。</p>
+                    </article>
+                </div>
+                <div class="video-section">
+                    <h3><i class="fas fa-video"></i> 数字人普法短视频</h3>
+                    <div class="video-placeholder">
+                        <i class="fas fa-play-circle"></i>
+                        <p>扫码关注抖音/视频号<br>观看更多普法短视频</p>
+                        <div class="qrcode-placeholder">
+                            <div class="qrcode">
+                                <i class="fas fa-qrcode"></i>
+                            </div>
+                            <p>嘉峪关律师普法</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 客户评价 -->
+    <section class="section testimonials-section">
+        <div class="container">
+            <h2 class="section-title">客户评价</h2>
+            <p class="section-subtitle">真实口碑，增强信任</p>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-header">
+                        <div class="client-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div class="client-info">
+                            <h4>王女士</h4>
+                            <p class="client-location">嘉峪关市</p>
+                        </div>
+                    </div>
+                    <div class="testimonial-content">
+                        <p>"张律师处理我的离婚案件很专业，熟悉嘉峪关本地离婚财产分割政策，帮我争取到了应得的权益，非常感谢！"</p>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-header">
+                        <div class="client-avatar">
+                            <i class="fas fa-user-tie"></i>
+                        </div>
+                        <div class="client-info">
+                            <h4>李先生</h4>
+                            <p class="client-location">嘉峪关某餐厅负责人</p>
+                        </div>
+                    </div>
+                    <div class="testimonial-content">
+                        <p>"我们餐厅的转让合同是张律师审核的，规避了很多风险，后续遇到债务问题也及时给出了解决方案，本地律师响应就是快！"</p>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-header">
+                        <div class="client-avatar">
+                            <i class="fas fa-user-graduate"></i>
+                        </div>
+                        <div class="client-info">
+                            <h4>刘先生</h4>
+                            <p class="client-location">嘉峪关市XX公司</p>
+                        </div>
+                    </div>
+                    <div class="testimonial-content">
+                        <p>"因合同纠纷被起诉，张律师在嘉峪关法院的辩护非常出色，最终案件调解成功，避免了公司重大损失，专业能力值得信赖！"</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 联系方式与预约咨询 -->
+    <section id="contact" class="section contact-section">
+        <div class="container">
+            <h2 class="section-title">联系方式与预约咨询</h2>
+            <p class="section-subtitle">嘉峪关本地律师，面对面咨询更放心</p>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-card">
+                        <h3><i class="fas fa-phone-alt"></i> 电话咨询</h3>
+                        <p class="contact-detail">24小时咨询热线</p>
+                        <a href="tel:13888888888" class="contact-link">138-8888-8888</a>
+                        <p class="contact-note">微信同号，添加请备注"法律咨询"</p>
+                    </div>
+                    <div class="contact-card">
+                        <h3><i class="fab fa-weixin"></i> 微信咨询</h3>
+                        <p class="contact-detail">扫码添加微信</p>
+                        <div class="wechat-qr">
+                            <div class="qrcode">
+                                <i class="fas fa-qrcode"></i>
+                            </div>
+                            <p>扫码免费领取《嘉峪关法律咨询指南》</p>
+                        </div>
+                    </div>
+                    <div class="contact-card">
+                        <h3><i class="fas fa-map-marker-alt"></i> 律所地址</h3>
+                        <p class="contact-detail">嘉峪关市XX路XX大厦X层</p>
+                        <p class="contact-address">近长城第一墩，交通便利，可免费停车</p>
+                        <div id="map" class="map-placeholder">
+                            <i class="fas fa-map"></i>
+                            <p>地图加载中...</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="appointment-form">
+                    <h3>预约咨询表单</h3>
+                    <p class="form-subtitle">提交预约，1小时内回复</p>
+                    <form id="consultationForm">
+                        <div class="form-group">
+                            <label for="name">姓名 *</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">电话 *</label>
+                            <input type="tel" id="phone" name="phone" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="consultType">咨询类型 *</label>
+                            <select id="consultType" name="consultType" required>
+                                <option value="">请选择</option>
+                                <option value="民事">民事纠纷</option>
+                                <option value="刑事">刑事辩护</option>
+                                <option value="商事">商事纠纷</option>
+                                <option value="房产">房产交易</option>
+                                <option value="其他">其他</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="description">简要描述 *</label>
+                            <textarea id="description" name="description" rows="4" required placeholder="请简要描述您的法律问题..."></textarea>
+                        </div>
+                        <div class="form-group">
+                            <label for="appointmentTime">预约时间</label>
+                            <input type="datetime-local" id="appointmentTime" name="appointmentTime">
+                        </div>
+                        <button type="submit" class="btn btn-submit">提交预约</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 底部信息 -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-info">
+                    <div class="footer-logo">
+                        <i class="fas fa-balance-scale"></i>
+                        <span>嘉峪关正义律师事务所</span>
+                    </div>
+                    <p class="footer-cert">执业证号: 123456789012345678</p>
+                    <p class="footer-cert">营业执照号: 91234567MA0ABCDEFG</p>
+                </div>
+                <div class="footer-disclaimer">
+                    <h4>合规声明</h4>
+                    <p>本网页信息仅为宣传用途，不构成法律意见，具体案件需结合事实分析。</p>
+                    <p>您提交的个人信息仅用于咨询沟通，我们将严格保密。</p>
+                </div>
+                <div class="footer-copyright">
+                    <p>&copy; 2026 嘉峪关张律师 保留所有权利</p>
+                    <p>设计: 专业律师宣传网页 | 更新: 2026年3月28日</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- 脚本 -->
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
